@@ -18,16 +18,16 @@ I'm a software engineer from Iraq. I build web and mobile apps and AI tools.
       <p>AI code review for GitHub pull requests, in Claude Code. A short briefing, a few verified findings, and nothing posted until you pick it.</p>
       <code>claude plugin marketplace add 1Zain/sukkal</code>
       <br><br>
-      <img src="https://img.shields.io/github/stars/1Zain/sukkal?style=flat&color=12838A" alt="Sukkal stars">
-      <img src="https://img.shields.io/github/v/release/1Zain/sukkal?include_prereleases&color=12838A&label=release" alt="Sukkal release">
+      <img src="https://img.shields.io/github/stars/1Zain/sukkal?style=flat&color=12838A&cacheSeconds=1800" alt="Sukkal stars">
+      <img src="https://img.shields.io/github/v/release/1Zain/sukkal?include_prereleases&color=12838A&label=release&cacheSeconds=1800" alt="Sukkal release">
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/1Zain/wifi-checkup">wifi-checkup</a></h3>
       <p>A Claude skill that finds and fixes what slows down home Wi-Fi: your computer, router, mesh and fiber box. Mac and Windows, English and Arabic.</p>
       <code>/plugin marketplace add 1Zain/wifi-checkup</code>
       <br><br>
-      <img src="https://img.shields.io/github/stars/1Zain/wifi-checkup?style=flat&color=0A7F55" alt="wifi-checkup stars">
-      <img src="https://img.shields.io/github/v/release/1Zain/wifi-checkup?color=0A7F55&label=release" alt="wifi-checkup release">
+      <img src="https://img.shields.io/github/stars/1Zain/wifi-checkup?style=flat&color=0A7F55&cacheSeconds=1800" alt="wifi-checkup stars">
+      <img src="https://img.shields.io/github/v/release/1Zain/wifi-checkup?color=0A7F55&label=release&cacheSeconds=1800" alt="wifi-checkup release">
     </td>
   </tr>
 </table>
