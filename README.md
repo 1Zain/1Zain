@@ -35,7 +35,7 @@ I'm a software engineer from Iraq. I build web and mobile apps and AI tools.
 ## Tech I work with
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,ts,react,nodejs,cs,dotnet,flutter,dart,tailwind,git&perline=10" alt="Python, TypeScript, React, Node.js, C#, .NET, Flutter, Dart, Tailwind, Git">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,svelte,nodejs,bun,cs,dotnet,python,flutter,dart,postgres,prisma,redis,mongodb,aws,docker,git&perline=10" alt="TypeScript, JavaScript, React, Next.js, Vue, Svelte, Node.js, Bun, C#, .NET, Python, Flutter, Dart, PostgreSQL, Prisma, Redis, MongoDB, AWS, Docker, Git">
 </p>
 
 ## Get in touch
